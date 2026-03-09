@@ -8,7 +8,7 @@ const GET_CITIES = gql`query($stateId: ID!) { cities(stateId: $stateId) { id nam
 const GET_METRICS = gql`query($stateId: ID, $cityId: ID) { metrics(stateId: $stateId, cityId: $cityId, year: 2024) { id lat lng value } }`;
 
 const client = new ApolloClient({
-  uri: 'http://localhost:4000/graphql',
+  uri: 'https://geospatial-backend-cs11.onrender.com/graphql',
   cache: new InMemoryCache(),
 });
 
